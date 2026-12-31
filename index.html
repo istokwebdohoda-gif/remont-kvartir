@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СевРемонт — ремонт квартир под ключ в Севастополе от 10 000 ₽/м²</title>
+  <meta name="description" content="Ремонт квартир и домов под ключ в Севастополе: косметический, капитальный и дизайнерский ремонт от 10 000 ₽/м². Договор, фиксированная смета, гарантия до 1 года, бесплатный замер и расчёт стоимости онлайн.">
+  <meta name="theme-color" content="#f4f7fc">
+  <meta property="og:title" content="СевРемонт — ремонт квартир под ключ в Севастополе">
+  <meta property="og:description" content="Рассчитайте стоимость ремонта за 30 секунд. Бесплатный замер, дизайн-проект в подарок, гарантия от 1 года по договору.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23304f9e'/%3E%3Cpath d='M32 15 14 30v19h12V37h12v12h12V30L32 15Z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="СевРемонт — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 11.2 12 4l8.5 7.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9.5h13V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 19.5v-5h4v5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="logo__text"><strong>СевРемонт</strong><small>ремонт квартир под ключ</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#services">Виды ремонта</a>
+        <a class="nav__link" href="#cases">Наши работы</a>
+        <a class="nav__link" href="#about">О компании</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#calculator">Калькулятор</a>
+        <a class="nav__phone nav__phone--mobile" href="tel:+79781234567">+7 (978) 123-45-67</a>
+        <button class="btn btn--primary nav__cta-mobile" type="button" data-open-lead data-source="Мобильное меню">Бесплатный замер</button>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+79781234567">
+          <span class="header__phone-label">Ежедневно 9:00–21:00</span>
+          <span class="header__phone-num">+7 (978) 123-45-67</span>
+        </a>
+        <button class="btn btn--primary header__btn" type="button" data-open-lead data-source="Шапка сайта">Бесплатный замер</button>
+        <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="container">
+        <div class="hero__card">
+          <div class="hero__badges">
+            <div class="hero__badge">
+              <strong>Работаем по договору</strong>
+              <span>Фиксированная смета и сроки</span>
+            </div>
+            <div class="hero__badge">
+              <strong>Бонус: 3D-проект</strong>
+              <span>Дизайн-проект в подарок</span>
+            </div>
+          </div>
+
+          <div class="hero__content">
+            <h1 class="hero__title" id="heroTitle">Ремонт квартир и домов <span class="hero__title-accent">«под ключ»</span> от <span class="hero__nowrap">10 000 ₽/м²</span> в Севастополе</h1>
+
+            <div class="hero__contact">
+              <div class="hero__contact-text">
+                <button class="hero__contact-title" type="button" data-open-lead data-source="Главный экран">Связаться с нами</button>
+                <p class="hero__contact-sub">Закажите бесплатную консультацию</p>
+              </div>
+              <button class="hero__avatar" type="button" data-open-lead data-source="Главный экран — фото" aria-label="Связаться с нами">
+                <img src="assets/img/avatar-hero.webp" width="240" height="240" alt="Инженер-сметчик компании СевРемонт">
+              </button>
+            </div>
+
+            <ul class="hero__perks" aria-label="Условия работы">
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Замер и смета — бесплатно</li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Рассрочка 0% на 12 месяцев</li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Гарантия по договору</li>
+            </ul>
+          </div>
+
+          <div class="hero__figure" aria-hidden="true">
+            <span class="hero__figure-shadow"></span>
+            <img src="assets/img/hero-worker.webp" width="1144" height="1400" alt="">
+          </div>
+
+          <a class="hero__cta" href="#calculator" aria-label="Рассчитать стоимость ремонта">
+            <span class="hero__cta-text">Рассчитать<br>стоимость</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ADVANTAGES ===================== -->
+    <section class="section advantages" id="advantages" aria-labelledby="advantagesTitle">
+      <div class="container advantages__wrap">
+        <div class="advantages__head reveal">
+          <span class="eyebrow">Почему «СевРемонт»</span>
+          <h2 class="h2" id="advantagesTitle">Расширенная гарантия<br>от 1 года по договору</h2>
+        </div>
+
+        <div class="advantages__grid">
+          <div class="advantages__left">
+            <article class="advantage reveal">
+              <div class="advantage__text">
+                <h3>Удалённый ремонт</h3>
+                <p>Контролируйте ход работ из любой точки мира: еженедельные фото- и видеоотчёты, онлайн-смета и чат с прорабом.</p>
+              </div>
+              <img class="advantage__thumb" src="assets/img/feature-1.webp" width="420" height="420" loading="lazy" alt="Санузел после ремонта">
+            </article>
+
+            <article class="advantage reveal">
+              <div class="advantage__text">
+                <h3>Срок от 2 до 4 месяцев</h3>
+                <p>Соблюдаем сроки из договора: за каждый день просрочки платим неустойку. Средний срок ремонта «под ключ» — 3–4 месяца.</p>
+              </div>
+              <img class="advantage__thumb" src="assets/img/feature-2.webp" width="420" height="420" loading="lazy" alt="Ванная комната после ремонта">
+            </article>
+
+            <div class="advantages__cards">
+              <div class="mini-card reveal">
+                <span class="mini-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3.5" width="16" height="17" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <p><strong>Строительный контроль</strong> Инженер принимает каждый этап работ и фиксирует результат в акте.</p>
+              </div>
+              <div class="mini-card reveal">
+                <span class="mini-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 14.8c1.7.6 2.8 2.2 3.2 4.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <p><strong>110+ мастеров в штате</strong> Проверенные специалисты из Севастополя и Крыма, без случайных субподрядчиков.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="advantages__media reveal">
+            <img src="assets/img/service-main.webp" width="985" height="788" loading="lazy" alt="Гостиная после дизайнерского ремонта от СевРемонт">
+            <figcaption class="advantages__chip">
+              <span class="advantages__chip-dot" aria-hidden="true"></span>
+              Сдано 320+ объектов в Севастополе
+            </figcaption>
+          </figure>
+        </div>
+
+        <a class="round-down" href="#services" aria-label="Перейти к видам ремонта">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section services" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Виды ремонта</span>
+            <h2 class="h2" id="servicesTitle">Ремонт под любую задачу и бюджет</h2>
+          </div>
+          <p class="section-head__text">Делаем ремонт квартир, домов и апартаментов в Севастополе и Крыму. Выберите формат — а точную смету рассчитаем после бесплатного замера.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal" data-service="cosmetic">
+            <div class="service-card__media">
+              <img src="assets/img/service-cosmetic.webp" width="700" height="700" loading="lazy" alt="Косметический ремонт квартиры">
+              <span class="service-card__price">от 10 000 ₽/м²</span>
+              <span class="service-card__tag">Быстро и аккуратно</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Косметический</h3>
+              <p class="service-card__desc">Обновим квартиру без сложных перепланировок — за 2–3 месяца и с минимальным вмешательством в конструкции.</p>
+              <ul class="service-card__list">
+                <li>Выравнивание и покраска стен, обои</li>
+                <li>Замена напольного покрытия</li>
+                <li>Установка дверей, плинтусов, розеток</li>
+                <li>Косметический ремонт санузла</li>
+              </ul>
+              <div class="service-card__foot">
+                <span class="service-card__term">Срок: от 2 месяцев</span>
+                <button class="btn btn--soft" type="button" data-calc-type="cosmetic">Рассчитать
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service="capital">
+            <div class="service-card__media">
+              <img src="assets/img/service-capital.webp" width="700" height="700" loading="lazy" alt="Капитальный ремонт квартиры">
+              <span class="service-card__price">от 16 500 ₽/м²</span>
+              <span class="service-card__tag service-card__tag--accent">Выбор 7 из 10 клиентов</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Капитальный</h3>
+              <p class="service-card__desc">Полная замена коммуникаций и черновая отделка. Идеально для вторички и новостроек без отделки.</p>
+              <ul class="service-card__list">
+                <li>Демонтаж, вывоз мусора, стяжка</li>
+                <li>Электрика и сантехника «под ключ»</li>
+                <li>Штукатурка, плитка, чистовая отделка</li>
+                <li>Санузел под ключ и монтаж дверей</li>
+              </ul>
+              <div class="service-card__foot">
+                <span class="service-card__term">Срок: от 3 месяцев</span>
+                <button class="btn btn--primary" type="button" data-calc-type="capital">Рассчитать
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service="designer">
+            <div class="service-card__media">
+              <img src="assets/img/case-living-after.webp" width="1200" height="900" loading="lazy" alt="Дизайнерский ремонт гостиной">
+              <span class="service-card__price">от 26 000 ₽/м²</span>
+              <span class="service-card__tag">Дизайн-проект в подарок</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Дизайнерский</h3>
+              <p class="service-card__desc">Авторский интерьер с 3D-визуализацией, авторским надзором и комплектацией — заезжайте и живите.</p>
+              <ul class="service-card__list">
+                <li>Дизайн-проект и 3D-визуализация</li>
+                <li>Свет, мебель и декор под ключ</li>
+                <li>Авторский надзор дизайнера</li>
+                <li>Сдача объекта «под заезд»</li>
+              </ul>
+              <div class="service-card__foot">
+                <span class="service-card__term">Срок: от 4 месяцев</span>
+                <button class="btn btn--soft" type="button" data-calc-type="designer">Рассчитать
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="services__note reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.9 7 9.5 4.1-1.6 7-5.2 7-9.5V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 11.8 2.2 2.2 4-4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Цена в договоре фиксируется и не растёт в процессе ремонта. Все материалы — с чеками и гарантией поставщика.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== MEASURE CTA ===================== -->
+    <section class="section measure" id="measure" aria-labelledby="measureTitle">
+      <div class="container">
+        <div class="measure__card reveal">
+          <div class="measure__content">
+            <span class="eyebrow eyebrow--light">Бесплатно и без обязательств</span>
+            <h2 class="h2 measure__title" id="measureTitle">Заявка на замер</h2>
+            <p class="measure__text">Инженер приедет в удобное время, замерит помещение, проверит коммуникации и в течение 24 часов пришлёт смету с фиксированной ценой.</p>
+
+            <form class="lead-form measure__form" id="measureForm" novalidate data-form="Заявка на замер">
+              <div class="lead-form__fields">
+                <label class="field">
+                  <span class="field__label">Телефон</span>
+                  <input class="field__input" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required data-phone>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Ваше имя</span>
+                  <input class="field__input" type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" minlength="2" required>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+              </div>
+              <button class="btn btn--primary measure__submit" type="submit">Отправить заявку
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <label class="consent">
+                <input type="checkbox" name="consent" required checked>
+                <span>Согласен с <a href="#privacy" data-open-privacy>политикой обработки персональных данных</a></span>
+              </label>
+            </form>
+          </div>
+
+          <div class="measure__media">
+            <img src="assets/img/measure-drill.webp" width="1400" height="933" loading="lazy" alt="Мастер с шуруповёртом на замере">
+            <div class="measure__badge">
+              <strong>Выезд в день обращения</strong>
+              <span>по Севастополю и ближнему пригороду</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CASES / BEFORE-AFTER ===================== -->
+    <section class="section cases" id="cases" aria-labelledby="casesTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Наши работы</span>
+            <h2 class="h2" id="casesTitle">Примеры «До и после»</h2>
+          </div>
+          <p class="section-head__text">Потяните ползунок влево или вправо — и посмотрите, как меняются квартиры после ремонта от «СевРемонт».</p>
+        </div>
+
+        <div class="cases__grid">
+          <article class="case-card reveal">
+            <div class="ba" style="--pos:50%">
+              <img class="ba__img" src="assets/img/case-living-after.webp" width="1200" height="900" loading="lazy" alt="Гостиная после капитального ремонта: светлая мебель, деревянный пол, панорамное окно">
+              <div class="ba__before" aria-hidden="true">
+                <img class="ba__img" src="assets/img/case-living-before.webp" width="1200" height="900" loading="lazy" alt="">
+              </div>
+              <span class="ba__label ba__label--left">До</span>
+              <span class="ba__label ba__label--right">После</span>
+              <div class="ba__divider" aria-hidden="true">
+                <span class="ba__handle">
+                  <svg viewBox="0 0 24 24"><path d="m9.5 7-5 5 5 5M14.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <input class="ba__range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Сравнение: до и после ремонта гостиной, ЖК «Муссон»">
+            </div>
+            <div class="case-card__body">
+              <h3>Двушка 54 м², ЖК «Муссон»</h3>
+              <p class="case-card__meta">Капитальный ремонт под ключ · 3,5 месяца</p>
+              <div class="case-card__foot">
+                <span class="case-card__price">1 448 000 ₽</span>
+                <span class="case-card__per">≈ 26 800 ₽/м²</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="ba" style="--pos:50%">
+              <img class="ba__img" src="assets/img/case-kitchen-after.webp" width="1200" height="900" loading="lazy" alt="Кухня-гостиная после ремонта: светлые шкафы, обеденная зона и окно">
+              <div class="ba__before" aria-hidden="true">
+                <img class="ba__img" src="assets/img/case-kitchen-before.webp" width="1200" height="900" loading="lazy" alt="">
+              </div>
+              <span class="ba__label ba__label--left">До</span>
+              <span class="ba__label ba__label--right">После</span>
+              <div class="ba__divider" aria-hidden="true">
+                <span class="ba__handle">
+                  <svg viewBox="0 0 24 24"><path d="m9.5 7-5 5 5 5M14.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <input class="ba__range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Сравнение: до и после ремонта кухни-гостиной, ул. Фиолентовская">
+            </div>
+            <div class="case-card__body">
+              <h3>Кухня-гостиная 42 м², ул. Фиолентовская</h3>
+              <p class="case-card__meta">Капитальный ремонт · 3 месяца</p>
+              <div class="case-card__foot">
+                <span class="case-card__price">980 000 ₽</span>
+                <span class="case-card__per">≈ 23 300 ₽/м²</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="ba" style="--pos:50%">
+              <img class="ba__img" src="assets/img/case-designer-after.webp" width="1200" height="900" loading="lazy" alt="Квартира после дизайнерского ремонта: стеклянная перегородка, серый диван, панорамный свет">
+              <div class="ba__before" aria-hidden="true">
+                <img class="ba__img" src="assets/img/case-designer-before.webp" width="1200" height="900" loading="lazy" alt="">
+              </div>
+              <span class="ba__label ba__label--left">До</span>
+              <span class="ba__label ba__label--right">После</span>
+              <div class="ba__divider" aria-hidden="true">
+                <span class="ba__handle">
+                  <svg viewBox="0 0 24 24"><path d="m9.5 7-5 5 5 5M14.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <input class="ba__range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Сравнение: до и после дизайнерского ремонта трёхкомнатной квартиры, ЖК «Огни Балаклавы»">
+            </div>
+            <div class="case-card__body">
+              <h3>Трёшка 78 м², ЖК «Огни Балаклавы»</h3>
+              <p class="case-card__meta">Дизайнерский ремонт · 5 месяцев</p>
+              <div class="case-card__foot">
+                <span class="case-card__price">2 950 000 ₽</span>
+                <span class="case-card__per">≈ 37 800 ₽/м²</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cases__footer reveal">
+          <p>Хотите увидеть такой ремонт вживую? Запишем на экскурсию по готовому объекту или рассчитаем похожий проект.</p>
+          <div class="cases__actions">
+            <button class="btn btn--primary" type="button" data-open-lead data-source="Экскурсия по объекту">Записаться на просмотр</button>
+            <a class="btn btn--ghost" href="#calculator">Рассчитать похожий ремонт</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">О компании</span>
+            <h2 class="h2" id="aboutTitle">От простого до премиум-варианта</h2>
+          </div>
+          <p class="section-head__text">«СевРемонт» — строительная компания из Севастополя. 14 лет делаем ремонт квартир и домов под ключ и отвечаем за результат по договору.</p>
+        </div>
+
+        <div class="about__grid">
+          <figure class="about__main reveal">
+            <img src="assets/img/about-main.webp" width="952" height="933" loading="lazy" alt="Кухня-гостиная после ремонта от компании СевРемонт">
+            <figcaption class="about__badge">
+              <strong>14 лет</strong>
+              <span>на рынке Севастополя и Крыма</span>
+            </figcaption>
+          </figure>
+
+          <div class="about__right">
+            <div class="about__thumbs reveal">
+              <img src="assets/img/about-bath-1.webp" width="800" height="533" loading="lazy" alt="Санузел в светлых тонах после ремонта">
+              <img src="assets/img/about-bath-2.webp" width="800" height="533" loading="lazy" alt="Санузел с отдельно стоящей ванной после ремонта">
+            </div>
+
+            <div class="about__text reveal">
+              <h3 class="about__subtitle">Дизайн-проект в подарок</h3>
+              <p>В штате — инженеры, дизайнеры и 110+ мастеров, поэтому мы не зависим от субподрядчиков и контролируем качество на каждом этапе. Работаем по договору с фиксированной сметой, а при заказе капитального или дизайнерского ремонта дарим дизайн-проект с 3D-визуализацией.</p>
+            </div>
+
+            <div class="about__stats reveal">
+              <div class="stat">
+                <span class="stat__num"><span data-count="14">0</span> <small>лет</small></span>
+                <span class="stat__label">делаем ремонт в Севастополе и Крыму</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num"><span data-count="110">0</span><small>+</small></span>
+                <span class="stat__label">мастеров, инженеров и дизайнеров в штате</span>
+              </div>
+            </div>
+
+            <ul class="about__facts reveal">
+              <li><strong>320+</strong> сданных объектов</li>
+              <li><strong>230+</strong> отзывов клиентов</li>
+              <li><strong>до 3 лет</strong> гарантии по договору</li>
+              <li><strong>0 ₽</strong> за замер и смету</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="reviews__panel">
+          <div class="reviews__head reveal">
+            <div>
+              <span class="eyebrow">Отзывы</span>
+              <h2 class="h2" id="reviewsTitle">Нам доверяют ремонт</h2>
+            </div>
+            <div class="reviews__rating">
+              <div class="reviews__score">
+                <strong>4,9</strong>
+                <div>
+                  <span class="stars" aria-label="Оценка 4,9 из 5">★★★★★</span>
+                  <p>230+ отзывов на картах и сервисах</p>
+                </div>
+              </div>
+              <div class="reviews__nav">
+                <button class="circle-btn" type="button" id="reviewsPrev" aria-label="Предыдущий отзыв">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 5-5m-5 5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="circle-btn" type="button" id="reviewsNext" aria-label="Следующий отзыв">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews__viewport reveal" id="reviewsViewport" tabindex="0" aria-label="Отзывы клиентов, прокручивается влево и вправо">
+            <div class="reviews__track" id="reviewsTrack">
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">Яндекс Карты</span></div>
+                <p class="review__text">Делали ремонт в двушке 54 м² «под ключ». Больше всего боялись, что смета вырастет в процессе, — но итог совпал с расчётом до рубля. Прораб Сергей был на связи каждый день, фотоотчёты присылал в чат.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--1" aria-hidden="true">ИК</span>
+                  <div><strong>Ирина Ковалёва</strong><small>Капитальный ремонт · ЖК «Муссон» · Ноябрь 2026</small></div>
+                </div>
+              </article>
+
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">2ГИС</span></div>
+                <p class="review__text">Заказывали дизайнерский ремонт трёшки. Дизайн-проект сделали в подарок, помогли выбрать мебель и свет. Срок сдвинулся всего на пять дней, и то по нашей вине — долго выбирали плитку. Результатом очень довольны.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--2" aria-hidden="true">ДР</span>
+                  <div><strong>Дмитрий Романов</strong><small>Дизайнерский ремонт · ЖК «Огни Балаклавы» · Октябрь 2026</small></div>
+                </div>
+              </article>
+
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">Авито Услуги</span></div>
+                <p class="review__text">Обновили квартиру перед продажей за 2,5 месяца. Смета — честные 10 000 ₽ за квадрат, без скрытых доплат и «внезапных» работ. Покупатели на первом же просмотре решили, что здесь был капитальный ремонт.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--3" aria-hidden="true">ЕС</span>
+                  <div><strong>Елена Савельева</strong><small>Косметический ремонт · ул. Фиолентовская · Сентябрь 2026</small></div>
+                </div>
+              </article>
+
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">Яндекс Карты</span></div>
+                <p class="review__text">Жили в другом городе и контролировали ремонт удалённо. Каждую пятницу получали видеоотчёт, все чеки и накладные — в личном кабинете. Приехали принимать работу — замечаний нет, только пара пожеланий по мебели, которые сразу учли.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--4" aria-hidden="true">АТ</span>
+                  <div><strong>Алексей Ткаченко</strong><small>Капитальный ремонт · ул. Вакуленчука · Август 2026</small></div>
+                </div>
+              </article>
+
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">2ГИС</span></div>
+                <p class="review__text">Отдельное спасибо за санузел: плитка уложена идеально, всё герметично, вода уходит как надо. Через месяц вызывали мастера по мелочи — перевесить полотенцесушитель. Приехали бесплатно, по гарантии, в тот же день.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--5" aria-hidden="true">МЛ</span>
+                  <div><strong>Марина Литвинова</strong><small>Капитальный ремонт · Инкерман · Июль 2026</small></div>
+                </div>
+              </article>
+
+              <article class="review">
+                <div class="review__top"><span class="stars" aria-label="5 из 5">★★★★★</span><span class="review__source">Отзовик</span></div>
+                <p class="review__text">Сравнивал пять подрядчиков. Здесь единственные показали детальную смету по позициям и не стали навязывать лишние работы. Итог — ровно та сумма, что в договоре, плюс понятный график платежей. Рекомендую тем, кто ценит порядок.</p>
+                <div class="review__author">
+                  <span class="review__avatar review__avatar--6" aria-hidden="true">СГ</span>
+                  <div><strong>Сергей Гриценко</strong><small>Дизайнерский ремонт · ул. Очаковцев · Июнь 2026</small></div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="reviews__dots" id="reviewsDots" role="group" aria-label="Страницы отзывов"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CALCULATOR ===================== -->
+    <section class="section calculator" id="calculator" aria-labelledby="calcTitle">
+      <div class="container">
+        <div class="calc reveal" id="calc">
+          <div class="calc__head">
+            <div>
+              <span class="eyebrow">Калькулятор стоимости</span>
+              <h2 class="h2" id="calcTitle">Рассчитайте ремонт за 30 секунд</h2>
+            </div>
+            <p class="calc__head-text">Ответьте на 5 вопросов — покажем предварительную стоимость, срок и платёж в рассрочку. Точная смета — после бесплатного замера.</p>
+          </div>
+
+          <div class="calc__grid">
+            <div class="calc__controls">
+              <!-- 1. Тип ремонта -->
+              <fieldset class="calc-group">
+                <legend class="calc-group__title"><span class="calc-step">1</span>Тип ремонта</legend>
+                <div class="calc-types">
+                  <label class="calc-type">
+                    <input type="radio" name="calcType" value="cosmetic">
+                    <span class="calc-type__box">
+                      <span class="calc-type__name">Косметический</span>
+                      <span class="calc-type__price">от 10 000 ₽/м²</span>
+                      <span class="calc-type__desc">Обновление отделки без перепланировки</span>
+                    </span>
+                  </label>
+                  <label class="calc-type">
+                    <input type="radio" name="calcType" value="capital" checked>
+                    <span class="calc-type__box">
+                      <span class="calc-type__badge">Хит</span>
+                      <span class="calc-type__name">Капитальный</span>
+                      <span class="calc-type__price">от 16 500 ₽/м²</span>
+                      <span class="calc-type__desc">Коммуникации, стяжка, штукатурка, отделка</span>
+                    </span>
+                  </label>
+                  <label class="calc-type">
+                    <input type="radio" name="calcType" value="designer">
+                    <span class="calc-type__box">
+                      <span class="calc-type__name">Дизайнерский</span>
+                      <span class="calc-type__price">от 26 000 ₽/м²</span>
+                      <span class="calc-type__desc">Авторский проект, свет, мебель и декор</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- 2. Площадь -->
+              <fieldset class="calc-group">
+                <legend class="calc-group__title"><span class="calc-step">2</span>Площадь квартиры</legend>
+                <div class="calc-area">
+                  <div class="calc-area__value">
+                    <label class="sr-only" for="calcAreaNum">Площадь, м²</label>
+                    <input type="number" id="calcAreaNum" min="20" max="200" step="1" value="54" inputmode="numeric">
+                    <span>м²</span>
+                  </div>
+                  <div class="calc-area__slider">
+                    <label class="sr-only" for="calcArea">Площадь: от 20 до 200 квадратных метров</label>
+                    <input type="range" id="calcArea" min="20" max="200" step="1" value="54">
+                    <div class="calc-area__scale" aria-hidden="true"><span>20 м²</span><span>110 м²</span><span>200 м²</span></div>
+                  </div>
+                </div>
+                <div class="calc-chips" role="group" aria-label="Популярные площади">
+                  <button type="button" class="chip" data-area="30">30 м² · студия</button>
+                  <button type="button" class="chip" data-area="45">45 м² · однушка</button>
+                  <button type="button" class="chip" data-area="54">54 м² · двушка</button>
+                  <button type="button" class="chip" data-area="72">72 м² · трёшка</button>
+                  <button type="button" class="chip" data-area="110">110 м² · дом</button>
+                </div>
+              </fieldset>
+
+              <!-- 3. Тип жилья -->
+              <fieldset class="calc-group">
+                <legend class="calc-group__title"><span class="calc-step">3</span>Тип жилья</legend>
+                <div class="segmented">
+                  <label class="segmented__item">
+                    <input type="radio" name="calcHousing" value="new" checked>
+                    <span>Новостройка <em>без демонтажа</em></span>
+                  </label>
+                  <label class="segmented__item">
+                    <input type="radio" name="calcHousing" value="secondary">
+                    <span>Вторичка <em>демонтаж и вывоз мусора +12%</em></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- 4. Комплектация -->
+              <fieldset class="calc-group">
+                <legend class="calc-group__title"><span class="calc-step">4</span>Комплектация</legend>
+                <div class="calc-packages">
+                  <label class="calc-package">
+                    <input type="radio" name="calcPackage" value="works">
+                    <span class="calc-package__box">
+                      <strong>Только работы</strong>
+                      <small>Материалы покупаете сами — подскажем, что и сколько нужно</small>
+                      <em>базовая цена</em>
+                    </span>
+                  </label>
+                  <label class="calc-package">
+                    <input type="radio" name="calcPackage" value="rough">
+                    <span class="calc-package__box">
+                      <strong>Работы + черновые материалы</strong>
+                      <small>Смеси, профиль, электрика, трубы, гидроизоляция — от нас</small>
+                      <em>+22% к стоимости работ</em>
+                    </span>
+                  </label>
+                  <label class="calc-package">
+                    <input type="radio" name="calcPackage" value="turnkey" checked>
+                    <span class="calc-package__box">
+                      <strong>Под ключ с материалами</strong>
+                      <small>Черновые и чистовые материалы, сантехника и электрика</small>
+                      <em>+45% к стоимости работ · выгодно</em>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- 5. Дополнительно -->
+              <fieldset class="calc-group">
+                <legend class="calc-group__title"><span class="calc-step">5</span>Дополнительно</legend>
+                <div class="calc-extras">
+                  <label class="calc-extra">
+                    <input type="checkbox" name="calcExtra" value="bath" data-price="95000" data-months="0.5" data-label="Санузел под ключ">
+                    <span class="calc-extra__box"><span class="calc-extra__check" aria-hidden="true"></span><span class="calc-extra__name">Санузел «под ключ»</span><span class="calc-extra__price">+95 000 ₽</span></span>
+                  </label>
+                  <label class="calc-extra">
+                    <input type="checkbox" name="calcExtra" value="electric" data-price="48000" data-months="0.3" data-label="Электрика и сантехника">
+                    <span class="calc-extra__box"><span class="calc-extra__check" aria-hidden="true"></span><span class="calc-extra__name">Разводка электрики и сантехники</span><span class="calc-extra__price">+48 000 ₽</span></span>
+                  </label>
+                  <label class="calc-extra">
+                    <input type="checkbox" name="calcExtra" value="cleaning" data-price="6500" data-months="0" data-label="Уборка после ремонта">
+                    <span class="calc-extra__box"><span class="calc-extra__check" aria-hidden="true"></span><span class="calc-extra__name">Уборка после ремонта</span><span class="calc-extra__price">+6 500 ₽</span></span>
+                  </label>
+                  <label class="calc-extra">
+                    <input type="checkbox" name="calcExtra" value="waste" data-price="8000" data-months="0" data-label="Вывоз мусора">
+                    <span class="calc-extra__box"><span class="calc-extra__check" aria-hidden="true"></span><span class="calc-extra__name">Вывоз строительного мусора</span><span class="calc-extra__price">+8 000 ₽</span></span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Summary -->
+            <aside class="calc-summary" aria-label="Предварительный расчёт стоимости">
+              <div class="calc-summary__top">
+                <span class="calc-summary__label">Предварительная стоимость</span>
+                <div class="calc-summary__total"><span id="calcTotal">1 291 950</span><span class="calc-summary__rub">₽</span></div>
+                <p class="calc-summary__sub" id="calcSummaryLine">Капитальный ремонт · 54 м² · под ключ</p>
+              </div>
+
+              <ul class="calc-breakdown">
+                <li>
+                  <span>Работы <em id="calcWorksMeta"></em></span>
+                  <strong id="calcWorks">—</strong>
+                </li>
+                <li>
+                  <span>Материалы <em id="calcMaterialsMeta"></em></span>
+                  <strong id="calcMaterials">—</strong>
+                </li>
+                <li id="calcExtrasRow" hidden>
+                  <span>Доп. услуги <em id="calcExtrasMeta"></em></span>
+                  <strong id="calcExtras">—</strong>
+                </li>
+              </ul>
+
+              <div class="calc-meta">
+                <div><span>Цена за м²</span><strong id="calcPerM2">—</strong></div>
+                <div><span>Срок работ</span><strong id="calcTerm">—</strong></div>
+              </div>
+
+              <div class="calc-installment">
+                <span class="calc-installment__badge">Рассрочка 0%</span>
+                <p><strong id="calcMonthly">—</strong> / мес. на 12 месяцев</p>
+              </div>
+
+              <button class="btn btn--white calc-summary__btn" type="button" id="calcSubmit">Получить точную смету
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="calc-summary__link" type="button" data-open-lead data-source="Калькулятор — бесплатный замер">или вызвать замерщика бесплатно</button>
+              <p class="calc-summary__note">Расчёт предварительный и не является публичной офертой. Точная смета — после бесплатного замера, цена фиксируется в договоре.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== OFFICE / MAP ===================== -->
+  <section class="section office" id="office" aria-labelledby="officeTitle">
+    <div class="container">
+      <h2 class="h2 office__title reveal" id="officeTitle">Наш офис находится в г. Севастополь</h2>
+      <div class="office__map reveal">
+        <div class="office__canvas">
+          <svg class="map" viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Стилизованная карта Севастополя с расположением офиса на ул. Большая Морская, 12">
+            <rect width="1200" height="540" fill="#eef1f5"/>
+            <ellipse cx="150" cy="120" rx="130" ry="80" fill="#dfe9dd"/>
+            <ellipse cx="1080" cy="420" rx="170" ry="70" fill="#dfe9dd"/>
+            <rect x="505" y="352" width="70" height="42" rx="8" fill="#dfe9dd"/>
+
+            <!-- district 1 -->
+            <g transform="translate(20 22) rotate(-7)">
+              <g fill="#e3e7ec">
+                <rect x="0" y="0" width="120" height="64" rx="4"/><rect x="140" y="0" width="150" height="64" rx="4"/><rect x="310" y="0" width="100" height="64" rx="4"/><rect x="430" y="0" width="150" height="64" rx="4"/><rect x="600" y="0" width="140" height="64" rx="4"/><rect x="760" y="0" width="120" height="64" rx="4"/>
+                <rect x="0" y="84" width="110" height="86" rx="4"/><rect x="140" y="84" width="150" height="86" rx="4"/><rect x="310" y="84" width="100" height="86" rx="4"/><rect x="430" y="84" width="150" height="86" rx="4"/><rect x="600" y="84" width="140" height="86" rx="4"/><rect x="760" y="84" width="120" height="86" rx="4"/>
+                <rect x="0" y="190" width="110" height="100" rx="4"/><rect x="140" y="190" width="150" height="100" rx="4"/><rect x="310" y="190" width="100" height="100" rx="4"/><rect x="430" y="190" width="150" height="100" rx="4"/><rect x="600" y="190" width="140" height="100" rx="4"/><rect x="760" y="190" width="120" height="100" rx="4"/>
+                <rect x="0" y="310" width="110" height="80" rx="4"/><rect x="140" y="310" width="150" height="80" rx="4"/><rect x="310" y="310" width="100" height="80" rx="4"/><rect x="430" y="310" width="150" height="80" rx="4"/><rect x="600" y="310" width="140" height="80" rx="4"/><rect x="760" y="310" width="120" height="80" rx="4"/>
+              </g>
+              <g fill="#edf0f4">
+                <rect x="18" y="16" width="38" height="22" rx="2"/><rect x="66" y="30" width="28" height="20" rx="2"/><rect x="160" y="14" width="52" height="24" rx="2"/><rect x="228" y="26" width="40" height="24" rx="2"/>
+                <rect x="328" y="104" width="30" height="36" rx="2"/><rect x="368" y="118" width="28" height="32" rx="2"/><rect x="456" y="100" width="48" height="28" rx="2"/><rect x="516" y="116" width="44" height="34" rx="2"/>
+                <rect x="160" y="210" width="46" height="30" rx="2"/><rect x="220" y="226" width="48" height="40" rx="2"/><rect x="620" y="210" width="44" height="28" rx="2"/><rect x="676" y="226" width="42" height="42" rx="2"/>
+                <rect x="456" y="330" width="42" height="26" rx="2"/><rect x="512" y="344" width="46" height="28" rx="2"/>
+              </g>
+              <g stroke="#d0d5de" stroke-width="15" stroke-linecap="round" fill="none">
+                <path d="M130 -40V560M300 -40V560M420 -40V560M590 -40V560M750 -40V560"/>
+                <path d="M-40 74H960M-40 180H960M-40 300H960M-40 400H960"/>
+              </g>
+              <g stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none">
+                <path d="M130 -40V560M300 -40V560M420 -40V560M590 -40V560M750 -40V560"/>
+                <path d="M-40 74H960M-40 180H960M-40 300H960M-40 400H960"/>
+              </g>
+            </g>
+
+            <!-- district 2 (top right) -->
+            <g transform="translate(820 -150) rotate(16)">
+              <g fill="#e4e8ed">
+                <rect x="0" y="0" width="130" height="70" rx="4"/><rect x="150" y="0" width="120" height="70" rx="4"/><rect x="290" y="0" width="140" height="70" rx="4"/>
+                <rect x="0" y="90" width="130" height="90" rx="4"/><rect x="150" y="90" width="120" height="90" rx="4"/><rect x="290" y="90" width="140" height="90" rx="4"/>
+                <rect x="0" y="200" width="130" height="80" rx="4"/><rect x="150" y="200" width="120" height="80" rx="4"/><rect x="290" y="200" width="140" height="80" rx="4"/>
+                <rect x="0" y="300" width="130" height="90" rx="4"/><rect x="150" y="300" width="120" height="90" rx="4"/><rect x="290" y="300" width="140" height="90" rx="4"/>
+                <rect x="0" y="410" width="130" height="80" rx="4"/><rect x="150" y="410" width="120" height="80" rx="4"/><rect x="290" y="410" width="140" height="80" rx="4"/>
+              </g>
+              <g fill="#eef1f5">
+                <rect x="20" y="16" width="44" height="26" rx="2"/><rect x="78" y="30" width="34" height="24" rx="2"/><rect x="310" y="108" width="50" height="30" rx="2"/><rect x="372" y="124" width="40" height="36" rx="2"/>
+              </g>
+              <g stroke="#d0d5de" stroke-width="16" stroke-linecap="round" fill="none">
+                <path d="M140 -40V560M280 -40V560M440 -40V560M-40 80H480M-40 190H480M-40 290H480M-40 400H480M-40 500H480"/>
+              </g>
+              <g stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none">
+                <path d="M140 -40V560M280 -40V560M440 -40V560M-40 80H480M-40 190H480M-40 290H480M-40 400H480M-40 500H480"/>
+              </g>
+            </g>
+
+            <!-- district 3 (bottom left) -->
+            <g transform="translate(-40 420) rotate(6)">
+              <g fill="#e2e6eb">
+                <rect x="0" y="0" width="100" height="60" rx="4"/><rect x="120" y="0" width="130" height="60" rx="4"/><rect x="270" y="0" width="110" height="60" rx="4"/><rect x="400" y="0" width="130" height="60" rx="4"/>
+                <rect x="0" y="80" width="100" height="70" rx="4"/><rect x="120" y="80" width="130" height="70" rx="4"/><rect x="270" y="80" width="110" height="70" rx="4"/><rect x="400" y="80" width="130" height="70" rx="4"/>
+              </g>
+              <g stroke="#d0d5de" stroke-width="14" stroke-linecap="round" fill="none"><path d="M110 -30V220M255 -30V220M390 -30V220M-30 70H600"/></g>
+              <g stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none"><path d="M110 -30V220M255 -30V220M390 -30V220M-30 70H600"/></g>
+            </g>
+
+            <!-- sea -->
+            <path d="M0 492 C150 456 262 470 384 500 C522 534 644 520 764 500 C900 477 1040 490 1200 470 L1200 540 L0 540 Z" fill="#d9e5f2"/>
+            <path d="M0 492 C150 456 262 470 384 500 C522 534 644 520 764 500 C900 477 1040 490 1200 470" fill="none" stroke="#c5d6e8" stroke-width="3"/>
+            <text class="map__sea" x="70" y="518">Севастопольская бухта</text>
+
+            <!-- main avenues -->
+            <g fill="none" stroke-linecap="round">
+              <path d="M-30 252 C180 236 330 288 560 266 S980 152 1230 192" stroke="#cbd1db" stroke-width="27"/>
+              <path d="M-30 252 C180 236 330 288 560 266 S980 152 1230 192" stroke="#fff" stroke-width="19"/>
+              <path d="M-20 462 C150 428 272 444 392 474 C530 508 644 496 774 478 C904 458 1044 470 1220 450" stroke="#cbd1db" stroke-width="23"/>
+              <path d="M-20 462 C150 428 272 444 392 474 C530 508 644 496 774 478 C904 458 1044 470 1220 450" stroke="#fff" stroke-width="15"/>
+              <path d="M560 266 C600 210 660 170 760 150" stroke="#fff" stroke-width="11"/>
+            </g>
+
+            <!-- labels -->
+            <text class="map__label" x="300" y="232" transform="rotate(-4 300 232)">ул. Большая Морская</text>
+            <text class="map__label" x="930" y="132" transform="rotate(-13 930 132)">пр. Нахимова</text>
+            <text class="map__label" x="86" y="346">ул. Ленина</text>
+            <text class="map__label map__label--area" x="588" y="452">Исторический центр</text>
+
+            <!-- marker -->
+            <g class="map__marker" transform="translate(700 300)">
+              <circle r="46" fill="#304f9e" opacity=".08"/>
+              <circle r="30" fill="#304f9e" opacity=".16"/>
+              <circle r="17" fill="#304f9e" stroke="#fff" stroke-width="3.5"/>
+              <path d="M0 -7.5 7.5 -1v8h-5v-4.5h-5V7h-5v-9L0 -7.5Z" fill="#fff" transform="translate(0 1)"/>
+            </g>
+            <g class="map__chip">
+              <rect x="576" y="368" width="248" height="38" rx="19" fill="#fff" stroke="#dfe4ec"/>
+              <text x="700" y="392" text-anchor="middle">ул. Большая Морская, 12</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside class="office__card">
+          <span class="office__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 11.2 12 4l8.5 7.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9.5h13V10" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 19.5v-5h4v5" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="office__label">Наш офис и шоурум</span>
+          <a class="office__phone" href="tel:+79781234567">+7 (978) 123-45-67</a>
+          <ul class="office__info">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Ежедневно с 9:00 до 21:00</strong>Приезжайте без записи — покажем образцы материалов</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              <span><strong>г. Севастополь, ул. Большая Морская, 12</strong>офис 305, 3 этаж, вход со двора</span>
+            </li>
+          </ul>
+          <a class="btn btn--ghost office__route" href="https://yandex.ru/maps/?text=%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2C%2012" target="_blank" rel="noopener">Построить маршрут
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7m0 0H9m8 0v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="СевРемонт — на главную">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 11.2 12 4l8.5 7.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9.5h13V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 19.5v-5h4v5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="logo__text"><strong>СевРемонт</strong><small>ремонт квартир под ключ</small></span>
+        </a>
+        <p>Ремонт квартир и домов под ключ в Севастополе и Крыму. Работаем по договору с фиксированной сметой с 2012 года.</p>
+        <button class="btn btn--primary" type="button" data-open-lead data-source="Подвал сайта">Заказать бесплатный замер</button>
+      </div>
+      <nav class="footer__col" aria-label="Разделы сайта">
+        <h3>Разделы</h3>
+        <a href="#services">Виды ремонта</a>
+        <a href="#cases">Примеры «До и после»</a>
+        <a href="#about">О компании</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#calculator">Калькулятор стоимости</a>
+      </nav>
+      <nav class="footer__col" aria-label="Услуги">
+        <h3>Услуги</h3>
+        <a href="#calculator" data-calc-type="cosmetic">Косметический ремонт</a>
+        <a href="#calculator" data-calc-type="capital">Капитальный ремонт</a>
+        <a href="#calculator" data-calc-type="designer">Дизайнерский ремонт</a>
+        <a href="#calculator" data-calc-type="capital">Ремонт новостроек</a>
+        <a href="#calculator" data-calc-type="capital">Ремонт вторички</a>
+      </nav>
+      <div class="footer__col footer__col--contacts">
+        <h3>Контакты</h3>
+        <a class="footer__phone" href="tel:+79781234567">+7 (978) 123-45-67</a>
+        <a href="mailto:hello@sevremont-demo.ru">hello@sevremont-demo.ru</a>
+        <p>г. Севастополь, ул. Большая Морская, 12, офис 305</p>
+        <p>Ежедневно с 9:00 до 21:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2012–2026 «СевРемонт». Демо-сайт: компания, цены, отзывы, кейсы и контакты вымышленные.</p>
+      <p>ИП Иванов И. И. · ИНН 000000000000 (демо) · <a href="#privacy" data-open-privacy>Политика конфиденциальности</a></p>
+    </div>
+  </footer>
+
+  <!-- ===================== MOBILE CTA ===================== -->
+  <div class="mobile-cta" id="mobileCta" aria-hidden="true">
+    <div class="mobile-cta__text"><span>от 10 000 ₽/м²</span><small>ремонт под ключ</small></div>
+    <a class="btn btn--primary" href="#calculator">Рассчитать стоимость</a>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх" title="Наверх">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- ===================== MODAL ===================== -->
+  <div class="modal" id="leadModal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="modal__view" id="modalFormView">
+        <span class="eyebrow" id="modalEyebrow">Заявка</span>
+        <h2 class="modal__title" id="modalTitle">Получить точную смету</h2>
+        <p class="modal__text" id="modalText">Оставьте контакты — инженер свяжется с вами в течение 15 минут, уточнит детали и согласует удобное время бесплатного замера.</p>
+
+        <div class="modal__estimate" id="modalEstimate" hidden>
+          <span>Ваш предварительный расчёт</span>
+          <strong id="modalEstimateTotal">—</strong>
+          <small id="modalEstimateLine">—</small>
+        </div>
+
+        <form class="lead-form modal__form" id="modalForm" novalidate>
+          <input type="hidden" name="source" id="modalSource" value="Заявка с сайта">
+          <input type="hidden" name="estimate" id="modalEstimateInput" value="">
+          <label class="field">
+            <span class="field__label">Ваше имя</span>
+            <input class="field__input" type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" minlength="2" required>
+            <span class="field__error" aria-live="polite"></span>
+          </label>
+          <label class="field">
+            <span class="field__label">Телефон</span>
+            <input class="field__input" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required data-phone>
+            <span class="field__error" aria-live="polite"></span>
+          </label>
+          <label class="field field--full">
+            <span class="field__label">Комментарий <em>необязательно</em></span>
+            <textarea class="field__input field__input--area" name="comment" rows="2" placeholder="Например: двушка 54 м², вторичка, нужен ремонт весной"></textarea>
+          </label>
+          <button class="btn btn--primary btn--full" type="submit">Отправить заявку
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <label class="consent">
+            <input type="checkbox" name="consent" required checked>
+            <span>Согласен с <a href="#privacy" data-open-privacy>политикой обработки персональных данных</a></span>
+          </label>
+        </form>
+      </div>
+
+      <div class="modal__view modal__success" id="modalSuccessView" hidden>
+        <span class="modal__check" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h2 class="modal__title" id="modalSuccessTitle">Заявка принята!</h2>
+        <p class="modal__text" id="modalSuccessText">Спасибо! Инженер свяжется с вами в течение 15 минут в рабочее время.</p>
+        <div class="modal__estimate modal__estimate--success" id="modalSuccessSummary" hidden>
+          <span>Ваш расчёт</span>
+          <strong id="modalSuccessTotal">—</strong>
+          <small id="modalSuccessLine">—</small>
+        </div>
+        <button class="btn btn--primary btn--full" type="button" data-modal-close>Отлично, закрыть</button>
+        <p class="modal__demo-note">Демо-режим: заявка никуда не отправляется и сохранена только в вашем браузере (localStorage).</p>
+      </div>
+
+      <div class="modal__view modal__privacy" id="modalPrivacyView" hidden>
+        <span class="eyebrow">Документы</span>
+        <h2 class="modal__title" id="modalPrivacyTitle">Политика обработки персональных данных</h2>
+        <div class="modal__scroll">
+          <p><strong>Это демонстрационный текст.</strong> Настоящий сайт создан как превью, данные форм сохраняются только в локальном хранилище браузера и не передаются третьим лицам.</p>
+          <p>1. Оператор обрабатывает персональные данные (имя, номер телефона, комментарий) исключительно для связи с пользователем по его заявке: консультации, согласования замера и подготовки сметы.</p>
+          <p>2. Правовое основание обработки — согласие субъекта персональных данных, которое он даёт, отмечая соответствующий пункт при отправке формы.</p>
+          <p>3. Данные хранятся не дольше, чем это необходимо для целей обработки, и удаляются по запросу пользователя.</p>
+          <p>4. Пользователь вправе отозвать согласие, направив обращение на демо-адрес hello@sevremont-demo.ru.</p>
+          <p>5. Для реального проекта замените этот текст на действующую политику оператора в соответствии с 152-ФЗ «О персональных данных».</p>
+        </div>
+        <button class="btn btn--primary btn--full" type="button" data-modal-close>Понятно, закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
